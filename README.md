@@ -1,6 +1,6 @@
-### Hello, I'm riven-byte1 👋
+### Hello, I'm Rizal Kurniawan 👋
 
-Code, coffee, and the occasional side project — fewer dependencies, fewer surprises. Based in Jember.
+Open-source enthusiast. I like small repos and honest READMEs — in small, tested steps. Based in Jember, Indonesia.
 
 <table>
   <tr>
@@ -13,9 +13,9 @@ Code, coffee, and the occasional side project — fewer dependencies, fewer surp
         <li>🌍 Based in Jember</li>
       </ul>
       <p>
-        <img src="https://img.shields.io/badge/SQLite-34d399?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-        <img src="https://img.shields.io/badge/FTS5-34d399?style=for-the-badge&logoColor=white" alt="FTS5" />
-        <img src="https://img.shields.io/badge/WAL-34d399?style=for-the-badge&logoColor=white" alt="WAL" />
+        <img src="https://img.shields.io/badge/DuckDB-76dabc?style=for-the-badge&logo=duckdb&logoColor=white" alt="DuckDB" />
+        <img src="https://img.shields.io/badge/Parquet-76dabc?style=for-the-badge&logo=apacheparquet&logoColor=white" alt="Parquet" />
+        <img src="https://img.shields.io/badge/Polars-76dabc?style=for-the-badge&logoColor=white" alt="Polars" />
       </p>
     </td>
     <td width="45%" valign="top">
@@ -27,15 +27,15 @@ Code, coffee, and the occasional side project — fewer dependencies, fewer surp
 
 **Currently**
 
-- 🧩 untangling a schema I wrote last year
-- 🔐 reading about auth flows again
-- 🥗 lunch away from the keyboard
+- 🎧 one playlist, one long refactor
+- 📝 writing the docs nobody wrote
+- 🛠️ patching a tiny CLI tool
 
 ---
 
 <p align="left">
   <img src="https://img.shields.io/github/followers/riven-byte1?label=Followers&style=social" alt="Followers" />
-  <a href="https://github.com/riven-byte1"><img src="https://img.shields.io/badge/GitHub-@riven--byte1-34d399?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/riven-byte1"><img src="https://img.shields.io/badge/GitHub-@riven--byte1-76dabc?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
-<sub>Drop a star if any of my repos helps you.</sub>
+<sub>Thanks for scrolling this far — thanks for supporting open source.</sub>
